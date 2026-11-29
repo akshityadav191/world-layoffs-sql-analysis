@@ -41,7 +41,7 @@ The cleaned dataset is analyzed to answer key business questions, including:
 ## How to Run
 1. Import the raw `layoffs.csv` dataset into a MySQL database as a table named `layoffs`.
 2. Run `data_cleaning.sql` to generate the cleaned `layoffs_staging2` table.
-3. Run `exploratory_data_analysis.sql` against `layoffs_staging2` to reproduce the analysis.
+3. Run `EDA.sql` against `layoffs_staging2` to reproduce the analysis.
 
 ## Acknowledgements
 The data cleaning workflow in this project was guided by **Alex The Analyst's** SQL Data Cleaning series and expanded with additional exploratory analysis.
