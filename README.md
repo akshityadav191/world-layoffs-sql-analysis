@@ -29,7 +29,7 @@ To preserve the raw data, all transformations were performed on staging tables (
    * Removed rows where both `total_laid_off` and `percentage_laid_off` were `NULL`, as they contained no usable layoff metrics.
 4. **Drop Unnecessary Columns:** Removed the temporary `row_num` helper column to finalize the clean dataset.
 
-## Phase 2: Exploratory Data Analysis (`exploratory_data_analysis.sql`)
+## Phase 2: Exploratory Data Analysis (`EDA.sql`)
 The cleaned dataset is analyzed to answer key business questions, including:
 * **Overall Impact:** Maximum single-day layoffs, companies with 100% workforce reductions, and total layoffs by company, industry, and country.
 * **Time-Series Trends:** Yearly layoff totals and monthly rolling totals using window functions.
